@@ -28,7 +28,7 @@
     "lint": "run-p lint:prettier lint:eslint lint:tsc"
   },
   "devDependencies": {
-    "@book000/eslint-config": "1.17.18",
+    "@book000/eslint-config": "1.18.3",
     "@book000/node-utils": "1.26.59",
     "@octokit/rest": "22.0.1",
     "@types/node": "26.6.11",
