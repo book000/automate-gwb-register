@@ -29,7 +29,7 @@
   },
   "devDependencies": {
     "@book000/eslint-config": "1.18.16",
-    "@book000/node-utils": "1.27.16",
+    "@book000/node-utils": "1.27.18",
     "@octokit/rest": "22.0.1",
     "@types/node": "26.6.12",
     "eslint": "10.17.0",
